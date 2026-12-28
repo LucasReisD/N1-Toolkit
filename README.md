@@ -79,7 +79,7 @@ Baixe o script, revise o conteúdo e execute:
 Depois de publicar `Felix.ps1` na raiz da branch `main`, o comando é:
 
 ```powershell
-irm https://raw.githubusercontent.com/LucasReisD/N1-Toolkit/refs/heads/main/Felix.ps1 | iex
+irm https://raw.githubusercontent.com/LucasReisD/N1-Toolkit/main/Felix.ps1 | iex
 ```
 
 **Segurança:** `irm | iex` baixa e executa imediatamente o conteúdo remoto. Em ambiente corporativo, prefira baixar o arquivo, revisar o código, validar seu SHA-256 ou assinatura por um canal independente e só então executá-lo. Não altere políticas de execução nem contorne controles do Windows para facilitar a execução.
